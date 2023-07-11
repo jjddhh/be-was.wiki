@@ -1,0 +1,13 @@
+### 초기 동작 원리
+> 서버 실행시 소켓이 생성되고, 해당 소켓은 8080 포트로 들어오는 요청을 listening 한다.
+> 
+> 요청이 들어오면 복제 소켓이 생성되고, 새로운 스레드에 해당 소켓을 넘겨주며 스레드를 시작시킨다.
+> 
+> 소켓의 InputStream 으로 요청이 들어오면 미리 만들어둔 템플릿대로 HTTP 성공 응답을 생성하고, 
+> OutputStream 으로 해당 응답을 보낸다.
+
+
+***
+# [웹 서버 1단계 ‐ index.html 응답](https://github.com/jjddhh/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-1%EB%8B%A8%EA%B3%84-%E2%80%90-index.html-%EC%9D%91%EB%8B%B5)
+
+# [웹 서버 2단계 - GET으로 회원가입](https://github.com/jjddhh/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-2%EB%8B%A8%EA%B3%84-%E2%80%90-GET%EC%9C%BC%EB%A1%9C-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
