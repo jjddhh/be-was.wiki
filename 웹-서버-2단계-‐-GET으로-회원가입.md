@@ -21,4 +21,8 @@
   > 성능적인 부분들을 고려했을때 Named Lock을 통한 동시성 제어가 가장 적합하다고 판단하여 이를 적용하고자 한다.
 
 ### 학습 내용
-- 
+- Named Lock
+  > 자바에서 자체적으로 제공하는 Named Lock 기능은 없는것으로 파악했다.
+  > 따라서 ConcurrentHashMap과 Reentrant Lock을 사용해서 Named Lock을 구현했다. <br/>
+  > Named Lock은 락의 식별자를 유연하게 지정할 수 있는데, 이러한 특성덕분에 여러 종류의 요청이 동시에 들어오는 상황에서 단일 Lock으로 인한 병목 현상을 완화할 수 있다.
+  > 일반적으로 Named Lock은 dbms에서 제공하는 기능이나 Redis를 활용해 구현하고는 한다.
