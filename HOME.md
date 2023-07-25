@@ -19,3 +19,5 @@
 ## [웹 서버 5단계 - 쿠키를 이용한 로그인](https://github.com/jjddhh/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-5%EB%8B%A8%EA%B3%84-%E2%80%90-%EC%BF%A0%ED%82%A4%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 ## [웹 서버 6단계 - 동적인 HTML](https://github.com/jjddhh/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-6%EB%8B%A8%EA%B3%84-%E2%80%90-%EB%8F%99%EC%A0%81%EC%9D%B8-HTML)
+
+## [웹 서버 7단계 - 게시판 기능 완성](https://github.com/jjddhh/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-7%EB%8B%A8%EA%B3%84-%E2%80%90-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EA%B8%B0%EB%8A%A5-%EC%99%84%EC%84%B1)
